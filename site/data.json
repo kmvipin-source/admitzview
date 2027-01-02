@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T14:20+05:30",
+ "generated": "2027-01-02T13:46+05:30",
  "cycle": "2027",
  "sample": false,
  "strict": true,
@@ -274,7 +274,7 @@
    "state": "All India",
    "kind": "exam",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -289,7 +289,7 @@
    "state": "All India",
    "kind": "exam",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "ffcac31f920ee5dc",
@@ -407,7 +407,7 @@
    "state": "Karnataka",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 18,
    "ai": false,
    "page_fp": "1c067d8da83837b8",
@@ -433,7 +433,7 @@
    "state": "Karnataka",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 82,
    "ai": false,
    "page_fp": "4baf76be2fb8531e",
@@ -459,7 +459,7 @@
    "state": "Karnataka",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 4,
    "ai": false,
    "page_fp": "08b420f75f862bf2",
@@ -485,7 +485,7 @@
    "state": "Karnataka",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "29a724e730c04e88",
@@ -509,7 +509,7 @@
    "state": "Karnataka",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -527,7 +527,7 @@
    "state": "Karnataka",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "e131663893cb32d5",
@@ -551,7 +551,7 @@
    "state": "Karnataka",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -568,7 +568,7 @@
    "state": "Karnataka",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -586,7 +586,7 @@
    "state": "Karnataka",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 1,
    "ai": false,
    "page_fp": "71407ec721d6248f",
@@ -610,7 +610,7 @@
    "state": "Karnataka",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -628,7 +628,7 @@
    "state": "Karnataka",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -645,7 +645,7 @@
    "state": "Karnataka",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -663,7 +663,7 @@
    "state": "Karnataka",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -679,7 +679,7 @@
    "state": "All India",
    "kind": "exam",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -696,7 +696,7 @@
    "state": "All India",
    "kind": "exam",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -714,7 +714,7 @@
    "state": "Delhi",
    "kind": "counselling",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -730,7 +730,7 @@
    "state": "Delhi",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -746,7 +746,7 @@
    "state": "Delhi",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -762,7 +762,7 @@
    "state": "Delhi",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -778,7 +778,7 @@
    "state": "Delhi",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -794,7 +794,7 @@
    "state": "Delhi",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -810,7 +810,7 @@
    "state": "Delhi",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -828,7 +828,7 @@
    "state": "Maharashtra",
    "kind": "counselling",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -844,7 +844,7 @@
    "state": "Maharashtra",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -860,7 +860,7 @@
    "state": "Maharashtra",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -876,7 +876,7 @@
    "state": "Maharashtra",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -892,7 +892,7 @@
    "state": "Maharashtra",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -908,7 +908,7 @@
    "state": "Maharashtra",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -924,7 +924,7 @@
    "state": "Maharashtra",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -940,7 +940,7 @@
    "state": "Maharashtra",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -956,7 +956,7 @@
    "state": "Maharashtra",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -974,7 +974,7 @@
    "state": "Maharashtra",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -990,7 +990,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -1006,7 +1006,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -1022,7 +1022,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -1038,7 +1038,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -1054,7 +1054,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -1070,7 +1070,7 @@
    "state": "West Bengal",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -1086,7 +1086,7 @@
    "state": "West Bengal",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -1102,7 +1102,7 @@
    "state": "Telangana",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -1118,7 +1118,7 @@
    "state": "Telangana",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -1134,7 +1134,7 @@
    "state": "Madhya Pradesh",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "ffcac31f920ee5dc",
@@ -1157,7 +1157,7 @@
    "state": "Haryana",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "00e9ed4291e32350",
@@ -1181,7 +1181,7 @@
    "state": "Jharkhand",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "4c3169a5157261dc",
@@ -1207,7 +1207,7 @@
    "state": "Meghalaya",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "7be16acb2a662534",
@@ -1230,7 +1230,7 @@
    "state": "Punjab",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "f2e32dbb234176b3",
@@ -1257,7 +1257,7 @@
    "state": "Bihar",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -1273,7 +1273,7 @@
    "state": "Jammu and Kashmir",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": "2026-10-25T01:33+05:30"
   },
@@ -1289,7 +1289,7 @@
    "state": "Karnataka",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "3276c5c0e55baea4",
@@ -1312,7 +1312,7 @@
    "state": "All India",
    "kind": "exam",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -1328,7 +1328,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -1344,7 +1344,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -1360,7 +1360,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "3b8eac33ac0d1522|9394dcd3458ee31e",
@@ -1383,7 +1383,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -1400,7 +1400,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "Couldn't read the official site today",
    "last_ok": null
   },
@@ -1417,7 +1417,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "7cc4a508f8dca853|d4a8c0963fe3d800",
@@ -1442,7 +1442,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "963ef43c8eb222ab",
@@ -1468,7 +1468,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "4b4c2ac67aa9200d",
@@ -1493,7 +1493,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -1509,7 +1509,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -1526,7 +1526,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -1542,7 +1542,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -1558,7 +1558,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "3b071e88e868e122",
@@ -1581,7 +1581,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -1597,7 +1597,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "bb8c8372510c3ef2",
@@ -1624,7 +1624,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "No official dates page set up yet",
    "last_ok": null
   },
@@ -1640,7 +1640,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "3282a662b2a6bd1a",
@@ -1664,7 +1664,7 @@
    "state": "Tamil Nadu",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "55c6a01bcb0f7488",
@@ -1693,7 +1693,7 @@
    "state": "Maharashtra",
    "kind": "college",
    "status": "ok",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "found": 0,
    "ai": false,
    "page_fp": "ae439c48d9606459|0308093757d4b3da",
@@ -1716,7 +1716,7 @@
    "state": "Uttar Pradesh",
    "kind": "college",
    "status": "failed",
-   "checked": "2027-01-01T14:20+05:30",
+   "checked": "2027-01-02T13:46+05:30",
    "reason": "Couldn't read the official site today",
    "last_ok": null
   }
@@ -1736,7 +1736,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-12-10T21:23+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -1752,7 +1752,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-10-25T01:54+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -1768,7 +1768,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-10-25T01:54+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -1784,7 +1784,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-10-25T01:54+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -1800,7 +1800,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-12-10T21:23+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -1816,7 +1816,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-12-10T21:23+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -1832,7 +1832,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-12-10T21:23+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -1848,7 +1848,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-10-25T01:54+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -1864,7 +1864,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-10-25T01:54+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -1880,7 +1880,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-10-25T01:54+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -1896,7 +1896,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-10-25T01:54+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -1912,7 +1912,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-12-10T21:23+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -1928,7 +1928,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-12-10T21:23+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -1944,7 +1944,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-12-10T21:23+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -1960,7 +1960,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-12-10T21:23+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -1976,7 +1976,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-12-10T21:23+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -1992,7 +1992,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-12-10T21:23+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "christ",
@@ -2008,7 +2008,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
    "first_seen": "2026-12-10T21:23+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2024,7 +2024,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-10-31T12:55+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2040,7 +2040,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2056,7 +2056,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-10-31T12:55+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2072,7 +2072,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-10-31T12:55+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2088,7 +2088,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-10-31T12:55+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2104,7 +2104,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2120,7 +2120,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-18T12:32+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2136,7 +2136,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2152,7 +2152,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2168,7 +2168,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-18T12:32+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2184,7 +2184,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2200,7 +2200,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2216,7 +2216,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-18T12:32+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2232,7 +2232,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-18T12:32+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2248,7 +2248,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2264,7 +2264,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2280,7 +2280,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2296,7 +2296,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2312,7 +2312,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2328,7 +2328,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2344,7 +2344,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2360,7 +2360,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2376,7 +2376,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-18T12:32+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2392,7 +2392,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2408,7 +2408,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2424,7 +2424,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2440,7 +2440,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2456,7 +2456,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-18T12:32+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2472,7 +2472,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2488,7 +2488,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2504,7 +2504,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2520,7 +2520,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2536,7 +2536,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-18T12:32+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2552,7 +2552,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2568,7 +2568,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-18T12:32+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2584,7 +2584,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-10-31T12:55+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2600,7 +2600,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2616,7 +2616,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-10-31T12:55+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2632,7 +2632,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-10-31T12:55+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2648,7 +2648,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-10-31T12:55+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2664,7 +2664,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2680,7 +2680,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2696,7 +2696,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2712,7 +2712,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2728,7 +2728,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2744,7 +2744,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2760,7 +2760,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2776,7 +2776,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2792,7 +2792,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2808,7 +2808,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-18T12:32+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2824,7 +2824,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-18T12:32+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2840,7 +2840,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-18T12:32+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2856,7 +2856,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2872,7 +2872,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-18T12:32+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2888,7 +2888,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2904,7 +2904,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2920,7 +2920,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2936,7 +2936,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2952,7 +2952,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2968,7 +2968,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -2984,7 +2984,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3000,7 +3000,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3016,7 +3016,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3032,7 +3032,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3048,7 +3048,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3064,7 +3064,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3080,7 +3080,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3096,7 +3096,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3112,7 +3112,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3128,7 +3128,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-10-31T12:55+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3144,7 +3144,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-10-31T12:55+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3160,7 +3160,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-10-31T12:55+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3176,7 +3176,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-10-31T12:55+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3192,7 +3192,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3208,7 +3208,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3224,7 +3224,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3240,7 +3240,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3256,7 +3256,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3272,7 +3272,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3288,7 +3288,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3304,7 +3304,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sju",
@@ -3320,7 +3320,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sju.edu.in/important-dates",
    "first_seen": "2026-12-04T07:57+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sjcc",
@@ -3336,7 +3336,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sjcc.edu.in/admission_procedure.php",
    "first_seen": "2026-10-25T18:09+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sjcc",
@@ -3352,7 +3352,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sjcc.edu.in/admission_procedure.php",
    "first_seen": "2026-10-25T18:09+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sjcc",
@@ -3368,7 +3368,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sjcc.edu.in/admission_procedure.php",
    "first_seen": "2026-10-25T18:09+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "sjcc",
@@ -3384,7 +3384,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://www.sjcc.edu.in/admission_procedure.php",
    "first_seen": "2026-10-25T18:09+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   },
   {
    "source": "pes",
@@ -3400,7 +3400,7 @@
    "verified": "1 reader (official dates page)",
    "url": "https://pes.edu/important-dates/",
    "first_seen": "2026-12-22T13:22+05:30",
-   "checked": "2027-01-01T14:20+05:30"
+   "checked": "2027-01-02T13:46+05:30"
   }
  ],
  "changes": [
